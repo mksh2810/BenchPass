@@ -27,5 +27,3 @@ A genomics run (`R-0427`) fails while the scientist is at the bench (`Sample 07`
 - [BioLab Mobile Web App](https://biolab.run/apps/mobile)
 - [MDN: `PushManager.subscribe()`](https://developer.mozilla.org/en-US/docs/Web/API/PushManager/subscribe)
 - [web.dev: Push Notifications FAQ](https://web.dev/articles/push-notifications-faq)
-- [Microsoft Learn: Cross-Device Resume](https://learn.microsoft.com/en-us/windows/apps/develop/windows-integration/cross-device-resume)
-- [Cloudflare Quick Tunnels](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/)
