@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="dark"] {
+  --bg: #0f1115;
+  --sidebar: #0b0d10;
+  --card: #171a21;
+  --border: #272c36;
+  --text: #f1f3f7;
+  --muted: #98a1b0;
+  --accent: #9d97ff;
+  --on-accent: #110f2e;
+  --success: #5fd39b;
+  --running: #f2b857;
+  --error: #ff8b86;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="light"] {
+  --bg: #f6f7f9;
+  --sidebar: #ffffff;
+  --card: #ffffff;
+  --border: #d0d5dd;
+  --text: #171a21;
+  --muted: #434b59;
+  --accent: #4b43c6;
+  --on-accent: #ffffff;
+  --success: #0f6b42;
+  --running: #855000;
+  --error: #b3261e;
+  --shadow: 0 1px 3px rgba(15, 17, 21, 0.08);
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-x: clip;
+}
+
+code,
+pre,
+.font-mono {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.bp-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.bp-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+}
+
+.bp-btn {
+  min-height: 40px;
+  border-radius: 10px;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.bp-phone-btn {
+  min-height: 52px;
+  border-radius: 14px;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

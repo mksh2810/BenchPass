@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.tsbuild/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Relay local database
+relay/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Test and coverage artifacts
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
